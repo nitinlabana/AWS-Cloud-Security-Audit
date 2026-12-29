@@ -1,0 +1,141 @@
+AWS CLOUD SECURITY AUDIT PROJECT
+
+Project Name:
+AWS Cloud Security Audit & Monitoring
+
+Section:
+01 - IAM Security Audit
+
+Cloud Provider:
+Amazon Web Services (AWS)
+
+Region:
+Asia Pacific (Sydney)
+
+Audit Type:
+Identity and Access Management (IAM) Security Audit
+
+Objective:
+To review IAM users, roles, policies, permissions
+and identify potential security risks.
+
+Status:
+Practical Audit Completed - Some Checks Pending
+
+========================================
+1. IAM USER AUDIT
+========================================
+
+IAM User Reviewed:
+s3-readonly-test
+
+User ARN:
+arn:aws:iam::652546415482:user/s3-readonly-test
+
+Policy Attached:
+S3-ReadOnly-Policy
+
+Permissions:
+- s3:ListBucket
+- s3:GetObject
+
+Permissions Boundary:
+Not configured
+
+MFA Status:
+Not Verified
+
+Group Membership:
+Not Verified
+
+Security Observation:
+The reviewed policy provides read-only access
+to the specified S3 bucket and its objects.
+
+No write or delete permissions were found
+in the reviewed policy.
+========================================
+2. IAM ROLE AUDIT
+========================================
+
+Role Name:
+EC2-S3-ReadOnly-Role
+
+Attached Policy:
+EC2-Specific-S3-ReadOnly
+
+Trusted Service:
+EC2 (ec2.amazonaws.com)
+
+Permissions:
+- s3:ListBucket
+- s3:GetObject
+
+Access Scope:
+cloud-portfolio-nitin bucket
+and its objects.
+
+Security Observation:
+The role allows EC2 instances to access
+the specified S3 bucket with read-only permissions.
+
+No write or delete permissions were found
+in the reviewed policy.
+
+Audit Status:
+Reviewed
+========================================
+3. IAM POLICY AUDIT
+========================================
+
+Customer-Managed Policies Reviewed:
+
+1. EC2-Specific-S3-ReadOnly
+2. S3-ReadOnly-Policy
+3. S3-ReadOnly-Policy-Test
+
+Observed Permissions:
+- s3:ListBucket
+- s3:GetObject
+
+Security Observation:
+The reviewed policies provide read-only
+access to the specified S3 resources.
+
+No PutObject or DeleteObject permissions
+were found in the reviewed policy documents.
+
+Audit Status:
+Reviewed
+
+Note:
+This audit covers the reviewed policies only.
+It does not confirm that all account permissions
+are secure.
+========================================
+4. IAM SECURITY RECOMMENDATIONS
+========================================
+
+1. Enable MFA for IAM users where applicable.
+2. Review IAM user access keys regularly.
+3. Remove unused credentials after verification.
+4. Follow the principle of least privilege.
+5. Review IAM roles and trust relationships.
+6. Avoid using AdministratorAccess for daily tasks.
+7. Review customer-managed policies periodically.
+8. Verify IAM group membership and password policy.
+
+========================================
+5. FINAL AUDIT SUMMARY
+========================================
+
+IAM User Audit: Partially Verified
+IAM Role Audit: Reviewed
+IAM Policy Audit: Reviewed
+
+MFA Verification: Pending
+Group Membership Verification: Pending
+Password Policy Verification: Pending
+
+Overall Status:
+IAM Security Audit - Partially Completed
