@@ -1,0 +1,104 @@
+# AWS CLOUD SECURITY AUDIT PROJECT
+
+**Project Name:** AWS Cloud Security Audit & Monitoring
+
+**Section:** 02 - S3 Security Audit
+
+**Cloud Provider:** Amazon Web Services (AWS)
+
+**Region:** Asia Pacific (Sydney)
+
+**Bucket Name:** cloud-portfolio-nitin
+
+**Audit Objective:** To review S3 bucket security, public access, encryption, versioning and access configurations.
+
+**Audit Status:** Bucket-Level Audit Completed
+
+---
+
+## 1. PUBLIC ACCESS AUDIT
+
+- Block Public Access: Enabled
+- All public access blocked: Yes
+
+**Observation:** Public access is blocked at the bucket level.
+
+## 2. BUCKET POLICY AUDIT
+
+- Custom Bucket Policy: Not configured
+- Bucket Policy JSON: Empty
+
+**Observation:** No custom bucket policy was attached to the bucket during the audit.
+
+## 3. OBJECT OWNERSHIP
+
+- Object Ownership: Bucket owner enforced
+- ACLs: Disabled
+
+**Observation:** Bucket owner enforced mode is enabled and ACLs are disabled.
+
+## 4. ENCRYPTION AUDIT
+
+- Default Encryption: SSE-S3
+- Bucket Key: Enabled
+- SSE-C: Blocked
+
+**Observation:** Default server-side encryption using SSE-S3 is enabled.
+
+## 5. VERSIONING AUDIT
+
+- Bucket Versioning: Disabled
+- MFA Delete: Disabled
+
+**Observation:** Versioning is not enabled. Previous object versions cannot be recovered through S3 versioning.
+
+## 6. SERVER ACCESS LOGGING
+
+- Server Access Logging: Disabled
+
+**Observation:** S3 server access logging was not enabled during the audit.
+
+## 7. STATIC WEBSITE HOSTING
+
+- Static Website Hosting: Disabled
+
+**Observation:** Static website hosting is disabled for this bucket.
+
+## 8. LIFECYCLE AND REPLICATION AUDIT
+
+- Lifecycle Rules: 0
+- Replication Rules: 0
+- Event Notifications: 0
+- Access Points: 0
+
+**Observation:** No lifecycle or replication rules were configured.
+
+## 9. OBJECT INVENTORY
+
+- Total Objects: 0
+
+**Observation:** The bucket was empty during the audit. Object-level security checks could not be performed.
+
+## 10. SECURITY RECOMMENDATIONS
+
+1. Consider enabling versioning after reviewing storage costs.
+2. Review server access logging requirements.
+3. Continue keeping Block Public Access enabled.
+4. Maintain default encryption.
+5. Review bucket policies periodically.
+6. Review lifecycle rules based on storage requirements.
+7. Perform object-level security checks when objects are available.
+
+## 11. FINAL AUDIT SUMMARY
+
+- Public Access: Blocked
+- Encryption: Enabled
+- ACLs: Disabled
+- Versioning: Disabled
+- Logging: Disabled
+- Bucket Objects: 0
+- Object-Level Audit: Pending
+
+**Overall Status:** S3 Bucket-Level Security Audit Completed.
+
+**Note:** No S3 configuration settings were changed during this audit.
