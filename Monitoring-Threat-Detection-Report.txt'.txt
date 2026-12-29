@@ -1,0 +1,96 @@
+# AWS CLOUD SECURITY AUDIT PROJECT
+
+**Project Name:** AWS Cloud Security Audit & Monitoring
+
+**Section:** 04 - Monitoring & Threat Detection
+
+**Cloud Provider:** Amazon Web Services (AWS)
+
+**Region:** Asia Pacific (Sydney)
+
+## 1. CLOUDWATCH DASHBOARD AUDIT
+
+- Custom Dashboards: 0
+- EC2 Metrics: Available
+- Dashboard Creation: Not Performed
+
+**Observation:** Default CloudWatch metrics were available, but no custom dashboard was created.
+
+## 2. CLOUDWATCH ALARM AUDIT
+
+Alarm Name: CloudSecurity-EC2-High-CPU-Alarm
+
+- State: OK
+- Threshold: CPUUtilization greater than 80%
+- Evaluation: 1 datapoint within 5 minutes
+- Actions: None configured
+
+## 3. CLOUDTRAIL MONITORING
+
+CloudTrail Event History was reviewed.
+
+Events inspected:
+
+1. DeleteSecurityGroup
+2. StopConfigurationRecorder
+3. DeleteConfigRule
+4. ListMlflowApps
+
+**Observation:**
+- DeleteSecurityGroup: Successful event recorded.
+- StopConfigurationRecorder: Configuration recorder stopped.
+- DeleteConfigRule: S3 public-read rule deletion recorded.
+- ListMlflowApps: SageMaker API event associated with resource-explorer-2 identity.
+
+**Security Note:**
+The ListMlflowApps event identity and authorization were not fully verified. It is classified as an unverified event requiring investigation, not a confirmed security incident.
+
+## 4. GUARDDUTY REVIEW
+
+- Advanced feature: Displayed as available with advanced feature in console.
+- Feature Enabled: No
+- Findings: Not Verified
+
+**Observation:** No GuardDuty feature was enabled during this audit.
+
+## 5. AWS CONFIG COMPLIANCE MONITORING
+
+- Recording Status: OFF
+- Recording Strategy: Record specific resource types
+- Conformance Packs: 0
+- Compliant Rules: 0
+- Noncompliant Rules: 0
+- Resource Inventory: 0
+
+**Observation:** Compliance results were unavailable because recording was OFF. Zero findings do not confirm that resources are compliant.
+
+## 6. SECURITY FINDINGS
+
+1. CloudWatch high CPU alarm was in OK state.
+2. Alarm actions were not configured.
+3. AWS Config recording was OFF.
+4. GuardDuty findings were not verified.
+5. ListMlflowApps event identity was not fully verified.
+6. Previous CloudTrail records showed configuration and security-group changes.
+
+## 7. SECURITY RECOMMENDATIONS
+
+1. Verify unknown CloudTrail activity.
+2. Review AWS account access and MFA settings.
+3. Review CloudWatch alarm notification requirements.
+4. Evaluate AWS Config recording requirements and costs before enabling it.
+5. Review GuardDuty options and pricing before enabling features.
+6. Regularly review CloudTrail event history.
+7. Investigate security-group and configuration changes.
+
+## 8. FINAL AUDIT SUMMARY
+
+CloudWatch Monitoring: Reviewed
+
+CloudTrail Monitoring: Reviewed
+
+GuardDuty: Not Enabled / Findings Not Verified
+
+AWS Config: Recording OFF
+
+Security Findings Review: Completed with Pending Verification
