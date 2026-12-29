@@ -1,0 +1,81 @@
+# AWS CLOUD SECURITY AUDIT PROJECT
+
+**Project Name:** AWS Cloud Security Audit & Monitoring
+
+**Section:** 03 - EC2 Security Audit
+
+**Cloud Provider:** Amazon Web Services (AWS)
+
+**Region:** Asia Pacific (Sydney)
+
+## 1. EC2 INSTANCE DETAILS
+
+- Instance Name: CloudSecurity-Web-Server
+- Instance ID: i-07229c1939cf195b2
+- Operating System: Amazon Linux 2023
+- Instance Type: Not recorded in this audit
+- Instance Status: Running (at the time of inspection)
+
+## 2. INSTANCE HEALTH CHECK
+
+- System Status Check: Passed
+- Instance Status Check: Passed
+- Attached EBS Status Check: Passed
+- Overall Status Checks: 3/3 Passed
+
+## 3. CLOUDWATCH METRICS AUDIT
+
+Metrics reviewed:
+
+- CPUUtilization
+- NetworkIn
+- NetworkOut
+- StatusCheckFailed
+- EBS Metrics
+
+Observed CPUUtilization: 0.48 (as previously recorded)
+
+Observed NetworkIn: 30,314 Bytes
+
+Observed NetworkOut: 2.248 Bytes (as recorded; exact metric timestamp not recorded)
+
+## 4. CLOUDWATCH ALARM AUDIT
+
+Alarm Name: CloudSecurity-EC2-High-CPU-Alarm
+
+- Alarm State: OK
+- Metric: CPUUtilization
+- Threshold: Greater than 80%
+- Evaluation Period: 1 datapoint within 5 minutes
+- Alarm Actions: No actions configured
+
+## 5. SECURITY OBSERVATIONS
+
+1. EC2 instance health checks passed during inspection.
+2. CloudWatch metrics were available.
+3. High CPU alarm was in OK state.
+4. No alarm action was configured.
+5. This audit does not establish that all EC2 security settings are secure.
+
+## 6. SECURITY RECOMMENDATIONS
+
+1. Review Security Group inbound and outbound rules.
+2. Allow SSH access only from trusted IP addresses.
+3. Review attached IAM roles and permissions.
+4. Monitor CPU and network metrics.
+5. Review CloudWatch alarm notification requirements.
+6. Keep the operating system updated.
+
+## 7. FINAL AUDIT SUMMARY
+
+EC2 Metrics Audit: Completed
+
+Instance Health Check: Passed (3/3)
+
+CloudWatch Alarm Audit: Completed
+
+Alarm Actions: Not Configured
+
+Overall Status: EC2 Monitoring Audit Completed
+
+**Note:** No EC2 configuration changes were made during this audit.
