@@ -1,0 +1,90 @@
+# AWS CLOUD SECURITY AUDIT & MONITORING
+
+## PROJECT OVERVIEW
+
+**Project Title:** AWS Cloud Security Audit & Monitoring
+
+**Cloud Provider:** Amazon Web Services (AWS)
+
+**Region:** Asia Pacific (Sydney)
+
+**Project Type:** Practical Cloud Security Audit
+
+## PROJECT OBJECTIVE
+
+To perform a practical security audit of AWS services, review access permissions, inspect storage security, monitor EC2 resources and analyze security-related events.
+
+## SERVICES REVIEWED
+
+1. AWS IAM
+2. Amazon S3
+3. Amazon EC2
+4. Amazon CloudWatch
+5. AWS CloudTrail
+6. AWS Config
+7. Amazon GuardDuty (Review only; not enabled)
+
+## PROJECT WORK COMPLETED
+
+### 1. IAM Security Audit
+- Reviewed IAM user permissions.
+- Inspected customer-managed policies.
+- Reviewed EC2 IAM role and trust relationship.
+- Identified pending MFA and group-membership verification.
+
+### 2. S3 Security Audit
+- Reviewed public access settings.
+- Inspected bucket policy and object ownership.
+- Reviewed encryption and versioning.
+- Inspected logging, lifecycle and replication settings.
+
+### 3. EC2 Security Audit
+- Reviewed EC2 instance health.
+- Inspected CloudWatch metrics.
+- Reviewed high CPU alarm configuration.
+
+### 4. Monitoring & Threat Detection
+- Reviewed CloudWatch monitoring.
+- Inspected CloudTrail events.
+- Reviewed AWS Config compliance status.
+- Reviewed GuardDuty availability without enabling it.
+- Documented events requiring further verification.
+
+## KEY FINDINGS
+
+- S3 Block Public Access was enabled.
+- S3 default encryption was enabled.
+- IAM read-only policies were reviewed.
+- EC2 health checks passed during inspection.
+- CloudWatch high CPU alarm was in OK state.
+- CloudTrail recorded security-related events.
+- AWS Config recording was OFF.
+- Some identity and security checks remain pending.
+
+## TOOLS & TECHNOLOGIES
+
+- AWS Management Console
+- AWS IAM
+- Amazon S3
+- Amazon EC2
+- Amazon CloudWatch
+- AWS CloudTrail
+- AWS Config
+
+## PROJECT LIMITATIONS
+
+- Some IAM checks remain unverified.
+- S3 bucket was empty during object-level review.
+- GuardDuty findings were not verified.
+- AWS Config recording was OFF.
+- One SageMaker API event requires identity verification.
+
+## CONCLUSION
+
+This project provided practical experience in AWS identity management, storage security, EC2 monitoring, CloudTrail event analysis and compliance auditing.
+
+The project helped identify security observations, pending verification items and recommended security improvements.
+
+**Project Status:** Practical Audit Documentation Completed with Pending Verification.
+
+**Prepared as:** AWS Cloud Security Learning Project
